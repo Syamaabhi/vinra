@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About Us - Vinra Group</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+body {
+  margin:0;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* HERO */
+.hero {
+  background:url('https://images.unsplash.com/photo-1503387762-592deb58ef4e') center/cover no-repeat;
+  height:80vh;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  color:#fff;
+  text-align:center;
+}
+.hero h1 {
+  font-size:50px;
+}
+
+/* SECTION */
+.section {
+  padding:60px 10%;
+}
+.section h2 {
+  text-align:center;
+  margin-bottom:30px;
+}
+
+/* ABOUT */
+.about {
+  display:flex;
+  gap:40px;
+  align-items:center;
+}
+.about img {
+  width:50%;
+  border-radius:10px;
+}
+.about-text {
+  width:50%;
+}
+
+/* SERVICES */
+.services {
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:20px;
+}
+.card {
+  padding:20px;
+  box-shadow:0 4px 10px rgba(0,0,0,0.1);
+  border-radius:10px;
+  text-align:center;
+}
+.card img {
+  width:100%;
+  border-radius:10px;
+}
+
+/* GALLERY */
+.gallery {
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:15px;
+}
+.gallery img {
+  width:100%;
+  border-radius:10px;
+}
+
+/* BLOG */
+.blogs {
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:20px;
+}
+.blog {
+  box-shadow:0 4px 10px rgba(0,0,0,0.1);
+  border-radius:10px;
+}
+.blog img {
+  width:100%;
+}
+.blog-content {
+  padding:15px;
+}
+
+/* FOOTER */
+.footer {
+  background:#111;
+  color:#fff;
+  padding:40px 10%;
+}
+.footer-grid {
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:20px;
+}
+.footer h4 {
+  margin-bottom:15px;
+}
+.footer ul {
+  list-style:none;
+  padding:0;
+}
+.footer ul li {
+  margin:8px 0;
+}
+.footer-bottom {
+  text-align:center;
+  margin-top:20px;
+}
+
+/* ANIMATION */
+.fade {
+  opacity:0;
+  transform:translateY(40px);
+  transition:1s;
+}
+.fade.show {
+  opacity:1;
+  transform:translateY(0);
+}
+
+/* RESPONSIVE */
+@media(max-width:900px){
+  .about {flex-direction:column;}
+  .about img, .about-text {width:100%;}
+  .services, .blogs {grid-template-columns:1fr;}
+  .gallery {grid-template-columns:1fr 1fr;}
+}
+</style>
+</head>
+
+<body>
+
+<!-- HERO -->
+<section class="hero">
+  <div>
+    <h1>About Vinra Group</h1>
+    <p>Building Spaces. Creating Experiences.</p>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="section about fade">
+  <img src="https://images.unsplash.com/photo-1505691938895-1758d7feb511">
+  <div class="about-text">
+    <h2>Who We Are</h2>
+    <p>
+      Vinra Group is a leading real estate, construction, and interior design company
+      delivering high-quality residential and commercial projects.
+    </p>
+    <p>
+      With years of expertise, we bring innovation, precision, and creativity into every project.
+    </p>
+  </div>
+</section>
+
+<!-- VISION -->
+<section class="section fade">
+  <h2>Our Vision</h2>
+  <p style="text-align:center;">
+    To become a trusted leader in construction and interior design by delivering excellence and innovation.
+  </p>
+</section>
+
+<!-- MISSION -->
+<section class="section fade">
+  <h2>Our Mission</h2>
+  <p style="text-align:center;">
+    To create functional, aesthetic, and sustainable spaces that enhance lifestyles and business environments.
+  </p>
+</section>
+
+<!-- SERVICES -->
+<section class="section fade">
+  <h2>Our Services</h2>
+  <div class="services">
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1487958449943-2429e8be8625">
+      <h3>Construction</h3>
+      <p>High-quality residential and commercial construction services.</p>
+    </div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1493809842364-78817add7ffb">
+      <h3>Interior Design</h3>
+      <p>Modern, stylish interiors tailored to your lifestyle.</p>
+    </div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e">
+      <h3>Architecture</h3>
+      <p>Creative and functional architectural planning solutions.</p>
+    </div>
+  </div>
+</section>
+
+<!-- AWARDS -->
+<section class="section fade">
+  <h2>Awards & Recognition</h2>
+  <ul style="text-align:center;">
+    <li>🏆 Best Interior Design Company 2020</li>
+    <li>🏆 100+ Happy Clients Across India</li>
+    <li>🏆 Excellence in Construction Award</li>
+  </ul>
+</section>
+
+<!-- GALLERY -->
+<section class="section fade">
+  <h2>Our Projects</h2>
+  <div class="gallery">
+    <img src="https://images.unsplash.com/photo-1494526585095-c41746248156">
+    <img src="https://images.unsplash.com/photo-1505691938895-1758d7feb511">
+    <img src="https://images.unsplash.com/photo-1502672260266-1c1ef2d93688">
+    <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e">
+  </div>
+</section>
+
+<!-- BLOG -->
+<section class="section fade">
+  <h2>Latest Blogs</h2>
+  <div class="blogs">
+    <div class="blog">
+      <img src="https://images.unsplash.com/photo-1505691938895-1758d7feb511">
+      <div class="blog-content">
+        <h4>Modern Interior Trends</h4>
+        <p>Explore latest interior styles and innovations.</p>
+      </div>
+    </div>
+    <div class="blog">
+      <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e">
+      <div class="blog-content">
+        <h4>Construction Tips</h4>
+        <p>Key tips for building durable structures.</p>
+      </div>
+    </div>
+    <div class="blog">
+      <img src="https://images.unsplash.com/photo-1494526585095-c41746248156">
+      <div class="blog-content">
+        <h4>Real Estate Guide</h4>
+        <p>Buying and investing in property made easy.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-grid">
+    
+    <div>
+      <h4>About</h4>
+      <p>Vinra Group delivers premium construction and interior design solutions.</p>
+    </div>
+
+    <div>
+      <h4>Media Coverage</h4>
+      <ul>
+        <li>News Articles</li>
+        <li>Press Releases</li>
+        <li>Interviews</li>
+      </ul>
+    </div>
+
+    <div>
+      <h4>Awards</h4>
+      <ul>
+        <li>Best Design Award</li>
+        <li>Top Builder 2022</li>
+        <li>Innovation Award</li>
+      </ul>
+    </div>
+
+    <div>
+      <h4>Contact</h4>
+      <p>Email: info@vinragroup.com</p>
+      <p>Phone: +91 88848 98765</p>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2026 Vinra Group. All rights reserved.</p>
+  </div>
+</footer>
+
+<!-- ANIMATION SCRIPT -->
+<script>
+const fades = document.querySelectorAll('.fade');
+
+window.addEventListener('scroll', () => {
+  fades.forEach(el => {
+    const top = el.getBoundingClientRect().top;
+    if(top < window.innerHeight - 100){
+      el.classList.add('show');
+    }
+  });
+});
+</script>
+
+</body>
+</html>
